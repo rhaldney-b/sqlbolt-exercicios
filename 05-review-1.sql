@@ -14,8 +14,8 @@ ORDER BY LATITUDE DESC
 -- 3. List all the cities west of Chicago, ordered from west to east 
 SELECT city, longitude
 FROM north_american_cities
-ORDER BY Longitude
-WHERE Longitude < -87.629798;
+WHERE Longitude < -87.629798
+ORDER BY Longitude;
 
 -- 4. List the two largest cities in Mexico (by population)
 SELECT city, population
